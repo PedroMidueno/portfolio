@@ -118,7 +118,7 @@ la variable `y`, declarada dentro de un bloque, podía ser accedida desde fuera 
 comportamiento sigue existiendo en JavaScript moderno, por eso ya no se recomienda declarar variables con `var`). El alcance por
 bloque se refiere a que las variables o constantes declaradas con `let` o `const`, solo pueden ser leídas en el mismo bloque o en
 bloques adyacentes *"hijos"*, pero las variables declaradas en bloques *"hijos"* no pueden ser leídas o accedidas desde bloques
-*"padres"* o superiores, veamos el siguiente ejemplo para enterderlo mejor:
+*"padres"* o superiores, veamos el siguiente ejemplo para entenderlo mejor:
 
 ``` js
 let var1 = 'outer'
