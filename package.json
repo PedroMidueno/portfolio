@@ -38,5 +38,8 @@
     "typescript": "^6.0.2",
     "vue-tsc": "^3.2.6"
   },
+  "engines": {
+    "node": ">=22.24"
+  },
   "packageManager": "pnpm@10.33.0"
 }
